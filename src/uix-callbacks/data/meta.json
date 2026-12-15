@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-17",
+ "generated": "2026-12-15",
  "repo": "kuertee/x4-mod-ui-extensions",
  "floor": "8.0.0.1",
  "floorLabel": "pre-8.0",
@@ -48,9 +48,11 @@
     "9.0.0.17",
     "9.0.0.18",
     "9.0.0.19.1",
-    "9.0.0.21"
+    "9.0.0.21",
+    "9.0.0.22",
+    "9.0.0.23"
    ],
-   "head": "9.0.0.21"
+   "head": "9.0.0.23"
   }
  },
  "versions": [
@@ -1164,13 +1166,73 @@
      "Helper": 16
     }
    }
+  },
+  {
+   "version": "9.0.0.22",
+   "line": "9.x",
+   "name": "9.0.0.22",
+   "published": "2026-12-10",
+   "prerelease": false,
+   "source": "kuertee/x4-mod-ui-extensions@9.0.0.22",
+   "counts": {
+    "files": 22,
+    "sites": 341,
+    "callbacks": 319,
+    "byAggregation": {
+     "none": 193,
+     "chained": 23,
+     "short-circuit": 15,
+     "last-wins": 72,
+     "multi-value": 15,
+     "unanimous": 1
+    },
+    "byKind": {
+     "event": 193,
+     "override": 126
+    },
+    "byHolder": {
+     "menu": 302,
+     "uix_menu": 1,
+     "Helper": 16
+    }
+   }
+  },
+  {
+   "version": "9.0.0.23",
+   "line": "9.x",
+   "name": "9.0.0.23",
+   "published": "2026-12-10",
+   "prerelease": false,
+   "source": "kuertee/x4-mod-ui-extensions@9.0.0.23",
+   "counts": {
+    "files": 22,
+    "sites": 341,
+    "callbacks": 319,
+    "byAggregation": {
+     "none": 193,
+     "chained": 23,
+     "short-circuit": 15,
+     "last-wins": 72,
+     "multi-value": 15,
+     "unanimous": 1
+    },
+    "byKind": {
+     "event": 193,
+     "override": 126
+    },
+    "byHolder": {
+     "menu": 302,
+     "uix_menu": 1,
+     "Helper": 16
+    }
+   }
   }
  ],
- "callbacks": 313,
+ "callbacks": 321,
  "menus": 20,
  "cover": [
   "8.0.1.0",
   "9.0.0.6",
-  "9.0.0.21"
+  "9.0.0.23"
  ]
 }

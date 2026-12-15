@@ -1,7 +1,7 @@
 {
  "repo": "kuertee/x4-mod-ui-extensions",
  "floor": "8.0.0.1",
- "generated": "2026-11-17",
+ "generated": "2026-12-15",
  "lines": {
   "8.x": [
    {
@@ -1115,6 +1115,66 @@
      }
     },
     "added": ["menu_station_configuration::displayPlan_on_after_build_method"],
+    "removed": []
+   },
+   {
+    "tag": "9.0.0.22",
+    "name": "9.0.0.22",
+    "published": "2026-12-10",
+    "prerelease": false,
+    "counts": {
+     "files": 22,
+     "sites": 341,
+     "callbacks": 319,
+     "byAggregation": {
+      "none": 193,
+      "chained": 23,
+      "short-circuit": 15,
+      "last-wins": 72,
+      "multi-value": 15,
+      "unanimous": 1
+     },
+     "byKind": {
+      "event": 193,
+      "override": 126
+     },
+     "byHolder": {
+      "menu": 302,
+      "uix_menu": 1,
+      "Helper": 16
+     }
+    },
+    "added": ["menu_interactmenu::cleanup", "menu_interactmenu::createSubSectionTable_add_content_at_bottom", "menu_interactmenu::createSubSectionTable_add_content_at_entry", "menu_interactmenu::createSubSectionTable_add_content_at_top", "menu_interactmenu::display_override_xy", "menu_interactmenu::draw_pre_frame_display", "menu_map::addSelectedComponent", "menu_map::onRenderTargetMouseDown"],
+    "removed": []
+   },
+   {
+    "tag": "9.0.0.23",
+    "name": "9.0.0.23",
+    "published": "2026-12-10",
+    "prerelease": false,
+    "counts": {
+     "files": 22,
+     "sites": 341,
+     "callbacks": 319,
+     "byAggregation": {
+      "none": 193,
+      "chained": 23,
+      "short-circuit": 15,
+      "last-wins": 72,
+      "multi-value": 15,
+      "unanimous": 1
+     },
+     "byKind": {
+      "event": 193,
+      "override": 126
+     },
+     "byHolder": {
+      "menu": 302,
+      "uix_menu": 1,
+      "Helper": 16
+     }
+    },
+    "added": [],
     "removed": []
    }
   ]
