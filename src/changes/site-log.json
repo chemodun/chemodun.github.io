@@ -1,6 +1,19 @@
 {
-  "through": "44e0d4158d639acb9872e3433d3ac0d536e5c6ec",
+  "through": "2182e1581e48c4fa502e51f6e34598623d7394c2",
   "days": [
+    {
+      "date": "2026-12-15",
+      "pages": [
+        {
+          "path": "/x4/modding-support/ui-modding/uix-callbacks/",
+          "title": "UIX callbacks",
+          "kind": "",
+          "lines": [
+            "cover UIX 9.0.0.22, 9.0.0.23"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-17",
       "pages": [
